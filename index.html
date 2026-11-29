@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cube Cruncher</title>
+    <link rel="stylesheet" href="./Styles/main.css" />
+</head>
+<body>
+    <main id="game-container">
+        <!-- WebGL Shader Layer: Procedural Dark Industrial Concrete & 3D Spinning Wrecking Ball -->
+        <canvas id="gl-canvas"></canvas>
+
+        <!-- 2D Mechanical & Particle Layer: Telescoping Piston Arm, Dynamic Claw & Sparks -->
+        <canvas id="overlay-canvas"></canvas>
+    </main>
+
+    <!-- Centralized Values -->
+    <script src="./Values/PhysicsValues.js"></script>
+    <script src="./Values/VisualValues.js"></script>
+    <script src="./Values/GameValues.js"></script>
+    <script src="./Values/CrunchValues.js"></script>
+
+    <!-- WebGL Shaders -->
+    <script src="./Shaders/ConcreteShader.js"></script>
+    <script src="./Shaders/BallShader.js"></script>
+    <script src="./Shaders/CubeShader.js"></script>
+
+    <!-- Feature Scripts -->
+    <script src="./Scripts/ShaderRenderer.js"></script>
+    <script src="./Scripts/BlockFracture.js"></script>
+    <script src="./Scripts/DustFluidSystem.js"></script>
+    <script src="./Scripts/PhysicsEngine.js"></script>
+    <script src="./Scripts/ParticleSystem.js"></script>
+    <script src="./Scripts/BlockRenderer.js"></script>
+    <script src="./Scripts/DispenserRenderer.js"></script>
+    <script src="./Scripts/SellZoneRenderer.js"></script>
+    <script src="./Scripts/ArmClawRenderer.js"></script>
+    <script src="./Scripts/InputController.js"></script>
+    <script src="./Scripts/main.js"></script>
+</body>
+</html>
